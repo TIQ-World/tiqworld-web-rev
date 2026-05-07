@@ -1343,7 +1343,7 @@
           <button class="tab-btn active-skills" id="tabSkills" onclick="switchSkillTab('skills')" style="flex:1;justify-content:center;">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
             Skills
-            <span style="font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;background:rgba(224,120,56,.15);border:1px solid rgba(224,120,56,.25);border-radius:999px;padding:.1rem .45rem;">246</span>
+            <span style="font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:700;background:rgba(224,120,56,.15);border:1px solid rgba(224,120,56,.25);border-radius:999px;padding:.1rem .45rem;">263</span>
           </button>
           <button class="tab-btn" id="tabCerts" onclick="switchSkillTab('certs')" style="flex:1;justify-content:center;">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
@@ -1359,14 +1359,21 @@
             <input id="skillSearch" type="text" placeholder="Search Skills" oninput="filterCards('skillSearch','skillList')" style="width:100%;padding:.55rem .75rem .55rem 2.25rem;background:var(--s850);border:1px solid rgba(61,70,83,.4);border-radius:.5rem;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;color:var(--s200);outline:none;transition:border-color .2s;box-sizing:border-box;" onfocus="this.style.borderColor='var(--c500)'" onblur="this.style.borderColor='rgba(61,70,83,.4)'" />
           </div>
           <div id="skillList" style="display:flex;flex-direction:column;gap:.375rem;max-height:280px;overflow-y:auto;padding-right:.25rem;scrollbar-width:thin;scrollbar-color:rgba(224,120,56,.3) transparent;">
-            <div class="skill-card"><span class="skill-name">NDT Services</span><span class="skill-count" style="color:var(--c500);">1,240</span></div>
-            <div class="skill-card"><span class="skill-name">Welding Inspection</span><span class="skill-count" style="color:var(--c500);">980</span></div>
-            <div class="skill-card"><span class="skill-name">Ultrasonic Testing (UT)</span><span class="skill-count" style="color:var(--c500);">894</span></div>
-            <div class="skill-card"><span class="skill-name">Radiographic Testing (RT)</span><span class="skill-count" style="color:var(--c500);">756</span></div>
-            <div class="skill-card"><span class="skill-name">Magnetic Particle (MT)</span><span class="skill-count" style="color:var(--c500);">623</span></div>
-            <div class="skill-card"><span class="skill-name">Phased Array UT (PAUT)</span><span class="skill-count" style="color:var(--c500);">412</span></div>
-            <div class="skill-card"><span class="skill-name">Eddy Current Testing (ET)</span><span class="skill-count" style="color:var(--c500);">389</span></div>
-            <div class="skill-card"><span class="skill-name">Liquid Penetrant (PT)</span><span class="skill-count" style="color:var(--c500);">356</span></div>
+            <div class="skill-card"><span class="skill-name">Welding Inspection - General</span><span class="skill-count" style="color:var(--c500);">67</span></div>
+            <div class="skill-card"><span class="skill-name">NDT Services</span><span class="skill-count" style="color:var(--c500);">39</span></div>
+            <div class="skill-card"><span class="skill-name">Inspection and Test Plan (ITP)</span><span class="skill-count" style="color:var(--c500);">36</span></div>
+            <div class="skill-card"><span class="skill-name">Welding Procedure Qualification (WPQ)</span><span class="skill-count" style="color:var(--c500);">36</span></div>
+            <div class="skill-card"><span class="skill-name">Welding Test by NDT</span><span class="skill-count" style="color:var(--c500);">36</span></div>
+            <div class="skill-card"><span class="skill-name">Field Quality - Mechanical</span><span class="skill-count" style="color:var(--c500);">35</span></div>
+            <div class="skill-card"><span class="skill-name">Magnetic Particle Inspection (MPI, MT)</span><span class="skill-count" style="color:var(--c500);">28</span></div>
+            <div class="skill-card"><span class="skill-name">Liquid Dye Penetration Inspection (PT)</span><span class="skill-count" style="color:var(--c500);">26</span></div>
+            <div class="skill-card"><span class="skill-name">Hydro Test</span><span class="skill-count" style="color:var(--c500);">24</span></div>
+            <div class="skill-card"><span class="skill-name">Painting &amp; Coating Inspection</span><span class="skill-count" style="color:var(--c500);">24</span></div>
+            <div class="skill-card"><span class="skill-name">Ultrasonic Inspection (UT)</span><span class="skill-count" style="color:var(--c500);">23</span></div>
+            <div class="skill-card"><span class="skill-name">Mechanical Inspection &amp; PMI</span><span class="skill-count" style="color:var(--c500);">23</span></div>
+            <div class="skill-card"><span class="skill-name">Pressure Vessels</span><span class="skill-count" style="color:var(--c500);">22</span></div>
+            <div class="skill-card"><span class="skill-name">Radiographic Film Interpretation (RTFI)</span><span class="skill-count" style="color:var(--c500);">22</span></div>
+            <div class="skill-card"><span class="skill-name">Inspection Coordination and Management</span><span class="skill-count" style="color:var(--c500);">22</span></div>
           </div>
         </div>
 
@@ -1377,14 +1384,21 @@
             <input id="certSearch" type="text" placeholder="Search Certification" oninput="filterCards('certSearch','certList')" style="width:100%;padding:.55rem .75rem .55rem 2.25rem;background:var(--s850);border:1px solid rgba(61,70,83,.4);border-radius:.5rem;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;color:var(--s200);outline:none;transition:border-color .2s;box-sizing:border-box;" onfocus="this.style.borderColor='var(--t500)'" onblur="this.style.borderColor='rgba(61,70,83,.4)'" />
           </div>
           <div id="certList" style="display:flex;flex-direction:column;gap:.375rem;max-height:280px;overflow-y:auto;padding-right:.25rem;scrollbar-width:thin;scrollbar-color:rgba(20,174,174,.3) transparent;">
-            <div class="skill-card"><span class="skill-name">ASNT UT Level 1</span><span class="skill-count" style="color:var(--t500);">512</span></div>
-            <div class="skill-card"><span class="skill-name">ASNT UT Level 2</span><span class="skill-count" style="color:var(--t500);">412</span></div>
-            <div class="skill-card"><span class="skill-name">ASNT UT Level 3</span><span class="skill-count" style="color:var(--t500);">389</span></div>
-            <div class="skill-card"><span class="skill-name">API 570 Pressure Vessel</span><span class="skill-count" style="color:var(--t500);">334</span></div>
-            <div class="skill-card"><span class="skill-name">ISO 9712 Certified</span><span class="skill-count" style="color:var(--t500);">298</span></div>
-            <div class="skill-card"><span class="skill-name">CWI (Welding Inspector)</span><span class="skill-count" style="color:var(--t500);">276</span></div>
-            <div class="skill-card"><span class="skill-name">PCN Certified</span><span class="skill-count" style="color:var(--t500);">241</span></div>
-            <div class="skill-card"><span class="skill-name">BINDT Certified</span><span class="skill-count" style="color:var(--t500);">198</span></div>
+            <div class="skill-card"><span class="skill-name">ASNT NDT UT 2</span><span class="skill-count" style="color:var(--t500);">83</span></div>
+            <div class="skill-card"><span class="skill-name">ASNT NDT MT 2</span><span class="skill-count" style="color:var(--t500);">82</span></div>
+            <div class="skill-card"><span class="skill-name">ASNT NDT PT 2</span><span class="skill-count" style="color:var(--t500);">79</span></div>
+            <div class="skill-card"><span class="skill-name">ASNT NDT RT 2</span><span class="skill-count" style="color:var(--t500);">70</span></div>
+            <div class="skill-card"><span class="skill-name">AWS CSWIP 3.1</span><span class="skill-count" style="color:var(--t500);">53</span></div>
+            <div class="skill-card"><span class="skill-name">Degree Mechanical Engineer (BS/BE/BTech)</span><span class="skill-count" style="color:var(--t500);">32</span></div>
+            <div class="skill-card"><span class="skill-name">ASNT NDT VT 2</span><span class="skill-count" style="color:var(--t500);">29</span></div>
+            <div class="skill-card"><span class="skill-name">API 510 - Pressure Vessel Inspector</span><span class="skill-count" style="color:var(--t500);">25</span></div>
+            <div class="skill-card"><span class="skill-name">Lead Auditor - ISO 9001</span><span class="skill-count" style="color:var(--t500);">22</span></div>
+            <div class="skill-card"><span class="skill-name">B Gas GR 2</span><span class="skill-count" style="color:var(--t500);">19</span></div>
+            <div class="skill-card"><span class="skill-name">API 570 - Piping Inspector</span><span class="skill-count" style="color:var(--t500);">15</span></div>
+            <div class="skill-card"><span class="skill-name">Diploma Mechanical Engineer</span><span class="skill-count" style="color:var(--t500);">12</span></div>
+            <div class="skill-card"><span class="skill-name">AWS Certified Welding Inspector</span><span class="skill-count" style="color:var(--t500);">12</span></div>
+            <div class="skill-card"><span class="skill-name">API 653 - Above Ground Storage Tank Inspector</span><span class="skill-count" style="color:var(--t500);">9</span></div>
+            <div class="skill-card"><span class="skill-name">ASNT NDT ET 2</span><span class="skill-count" style="color:var(--t500);">7</span></div>
           </div>
         </div>
 
