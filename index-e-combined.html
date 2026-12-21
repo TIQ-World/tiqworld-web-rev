@@ -233,6 +233,7 @@ section{padding:clamp(5rem,10vw,9rem) 0}
 .cta-band .btn.ghost:hover{background:#1D1D1F;color:#fff}
 .cta-band .btn.primary::before{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgb(255 255 255/.35),transparent);transform:skewX(-20deg);transition:left .7s var(--ease)}
 .cta-band .btn.primary:hover::before{left:130%}
+.cta-band .cta-copy{position:relative;z-index:1;max-width:32rem}.cta-band .cta-copy p{margin-top:1rem;font-size:1.05rem;font-weight:500;line-height:1.5}.cta-band .cta-copy strong{display:block;margin-top:1.2rem;font-size:1.05rem}
 /* footer */
 .ft{background:var(--nested);padding:4rem 0 2rem;font-size:.92rem;color:var(--text2);margin-top:6rem}
 .ft .cols{display:grid;grid-template-columns:1.6fr repeat(5,1fr);gap:2rem}
@@ -273,11 +274,11 @@ section{padding:clamp(5rem,10vw,9rem) 0}
 <section class="hero"><div class="wrap hero-grid">
  <div><span class="eyebrow">IIT Madras Research Park, Chennai</span>
   <h1 aria-label="The digital layer for manufacturing quality, employability, marketplace and advanced technologies">The digital layer for <span class="rot hl" aria-hidden="true"><span class="on">manufacturing quality.</span><span>Employability.</span><span>Marketplace.</span><span>Advanced Technologies.</span></span></h1>
-  <p class="lead">Employability, a marketplace and advanced technologies. One platform for the people, suppliers and research behind quality.</p>
+  <p class="lead">Employability, a Marketplace and Advanced technologies. One platform for the community engaged in Manufacturing Quality.</p>
   <div class="cta"><a class="btn primary" href="#employability">Explore the platform</a><a class="btn ghost" href="#platform">Platform statistics</a></div></div>
  <div class="stack" aria-label="Three pillars stacked on one digital layer">
   <div class="scene3d"><div class="slabs f0"><div class="slab s3"></div><div class="slab s2"></div><div class="slab s1"></div></div></div>
-  <ul class="callouts"><li class="c3"><span class="n">3</span><div><b>Advanced Technologies</b><small>Research &amp; Development</small></div></li><li class="c2"><span class="n">2</span><div><b>Marketplace</b><small>Suppliers &amp; eCommerce</small></div></li><li class="c1"><span class="n">1</span><div><b>Employability</b><small>Training &amp; Certification</small></div></li></ul></div>
+  <ul class="callouts"><li class="c3"><span class="n">3</span><div><b>Advanced Technologies</b><small>Research &amp; Development</small></div></li><li class="c2"><span class="n">2</span><div><b>Marketplace</b><small>Buy &amp; Sell</small></div></li><li class="c1"><span class="n">1</span><div><b>Employability</b><small>Training &amp; Certification</small></div></li></ul></div>
 </div></section>
 
 <section class="statement"><div class="wrap"><p data-scrub>Manufacturing runs on trust. A CV is a *guess.* TIQWorld turns skill into *proof:* trained, assessed, certified, *verifiable.*</p></div></section>
@@ -287,16 +288,16 @@ section{padding:clamp(5rem,10vw,9rem) 0}
  <div class="tiles">
   <article class="tile feature reveal" id="employability" data-spot><div class="row"><div class="ico"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/></svg></div><span class="status live">Live</span></div>
    <h3>Employability</h3><span class="tag">Training &amp; Certification</span>
-   <p>Train with providers, take proctored assessments, hold certificates anyone can verify, and get hired.</p>
+   <p>Train with Experts, take proctored assessments, hold certificates anyone can verify, and get hired.</p>
    <ul><li>Training and enrolments</li><li>Proctored assessments</li><li>Verifiable certificates</li><li>Jobs and contracts</li></ul><a class="more" href="explore.html">Explore live trainings &amp; jobs →</a></article>
   <article class="tile reveal" style="--d:.12s" id="marketplace" data-spot><div class="row"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 9l1.5-5h15L21 9"/><path d="M4 9v11h16V9"/><path d="M3 9c0 2 3 2 3 0 0 2 3 2 3 0 0 2 3 2 3 0 0 2 3 2 3 0 0 2 3 2 3 0"/></svg></div><span class="status">In development</span></div>
-   <h3>Marketplace</h3><span class="tag">Suppliers &amp; eCommerce</span>
+   <h3>Marketplace</h3><span class="tag">Buy &amp; Sell</span>
    <p>We are onboarding suppliers and enabling eCommerce for the equipment and services quality work depends on.</p>
    <ul><li>Supplier onboarding</li><li>eCommerce enablement</li><li>One account across TIQWorld</li></ul><a class="more" href="#">Register your interest →</a></article>
   <article class="tile reveal" style="--d:.24s" id="advanced" data-spot><div class="row"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><circle cx="12" cy="12" r="3"/></svg></div><span class="status">Research</span></div>
    <h3>Advanced Technologies</h3><span class="tag">Research &amp; Development</span>
-   <p>Research and development of new tools for manufacturing quality, including Inspector Mate.</p>
-   <ul><li>Inspector Mate</li><li>AI + HI methodology</li><li>Further R&amp;D projects</li></ul><a class="more" href="#">Learn about the research →</a></article>
+   <p>Research and development of new tools for manufacturing quality, Beginning with Inspector Mate.</p>
+   <ul><li>Inspector Mate</li><li>AI + HI methodology</li><li>Tell us your problems in Mfg. Quality</li></ul><a class="more" href="#">Learn about the research →</a></article>
  </div></div></section>
 
 <section id="story" class="scene" data-scene><div class="stick"><div class="wrap story-grid">
@@ -352,20 +353,13 @@ section{padding:clamp(5rem,10vw,9rem) 0}
  <p class="note">Figures from the existing platform statistics. Refresh from live data before publishing.</p></div></section>
 
 <section id="about" style="padding-top:2rem"><div class="wrap">
- <div class="found reveal"><div class="found-grid">
-  <div><span class="eyebrow">Foundations</span><h2 class="title">Built on standards. <span class="hl">Backed by research.</span></h2><p class="sub">Assessment and training follow the frameworks the industry already trusts, developed at IIT Madras.</p></div>
-  <div class="creds">
-   <div class="cred"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div><div><small>Assessment standard</small><b>ISO/IEC 17024</b></div></div>
-   <div class="cred"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2z"/><path d="M4 19V5M9 8h6"/></svg></div><div><small>Training alignment</small><b>ASME · AWS · ASTM</b></div></div>
-   <div class="cred"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="8" cy="12" r="4"/><circle cx="17" cy="12" r="3"/><path d="M12 12h2"/></svg></div><div><small>Methodology</small><b>AI + HI</b></div></div>
-  </div></div></div>
  <div class="backed reveal"><h3>Incubated and supported by</h3><div class="logos">
   <a class="lg" href="https://www.iitm.ac.in/"><span class="pic"><img src="assets/logos/iitm-logo.png" alt="IIT Madras"></span><div><b>IIT Madras</b><span>Incubation Centre</span></div></a>
   <a class="lg" href="https://cnde.in/"><span class="pic"><img src="assets/logos/cnde-logo.png" alt="CNDE"></span><div><b>CNDE</b><span>Centre for Non-Destructive Evaluation</span></div></a>
   <a class="lg" href="https://incubation.iitm.ac.in/"><span class="pic"><img src="assets/logos/incubation-logo.png" alt="IITM Incubation Cell"></span><div><b>IITM Incubation Cell</b><span>Innovation &amp; Entrepreneurship</span></div></a></div></div>
 </div></section>
 
-<section style="padding:0"><div class="wrap"><div class="cta-band reveal"><h2>Engineers, enterprises, training providers and vendors. One platform.</h2><div class="cta"><a class="btn primary" href="#">For professionals</a><a class="btn ghost" href="#">For organisations</a></div></div></div></section>
+<section style="padding:0"><div class="wrap"><div class="cta-band reveal"><div class="cta-copy"><h2>One platform for the Manufacturing Quality</h2><p>Engineers, Enterprises, Trainers, Manufacturers, Suppliers, Buyers</p><strong>Join the community</strong></div><div class="cta"><a class="btn primary" href="#">For Freshers &amp; Freelancers</a><a class="btn ghost" href="#">For Organizations</a></div></div></div></section>
 </main>
 
 <footer class="ft"><div class="wrap">
